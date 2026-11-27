@@ -1,0 +1,22 @@
+{
+  "name": "speakpulse-server",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "tsx watch src/index.ts",
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "test": "tsc && node --test dist/tests/analyzer.test.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "speakpulse": "file:.."
+  },
+  "devDependencies": {
+    "@types/express": "^5.0.0",
+    "@types/node": "^20.17.19",
+    "tsx": "^4.19.3",
+    "typescript": "^5.7.3"
+  }
+}
